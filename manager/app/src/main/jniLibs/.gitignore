@@ -1,5 +1,10 @@
-libzakozako.so
-libzakozakozako.so
-libkpmmgr.so
-libzako.so
+libksud.so
+libkernelsu.so
+libsusfsd.so
+libzakosign.so
 libandroidx.graphics.path.so
+libmmrl-file-manager.so
+libmmrl-kernelsu.so
+libadbroot.so
+# Release builds randomize the daemon and JNI library names.
+*.so
